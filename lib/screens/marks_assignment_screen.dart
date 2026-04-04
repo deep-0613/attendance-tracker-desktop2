@@ -240,7 +240,8 @@ class _MarksAssignmentScreenState extends State<MarksAssignmentScreen> {
     saveDir = downloads.existsSync() ? downloads : await getApplicationDocumentsDirectory();
 
     final session = selectedSession?.replaceAll(' ', '_') ?? 'marks';
-    final filePath = '${saveDir.path}\\${widget.courseCode}_${session}_marks.xlsx';
+    final courseName = widget.courseName.replaceAll(' ', '_');
+    final filePath = '${saveDir.path}\\${courseName}_${session}.xlsx';
     await File(filePath).writeAsBytes(fileBytes);
 
     if (mounted) {

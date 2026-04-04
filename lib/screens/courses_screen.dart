@@ -173,7 +173,7 @@ class CoursesScreen extends StatelessWidget {
                         );
                       }
                     },
-                    icon: isLab ? const Icon(Icons.grade, size: 18) : const Icon(Icons.people, size: 18),
+                    icon: isLab ? null : const Icon(Icons.people, size: 18),
                     label: Text(isLab ? 'Assign Marks' : 'Manage Attendance'),
                     style: ElevatedButton.styleFrom(
                       backgroundColor: const Color(0xFF1B5E20),
